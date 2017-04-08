@@ -12,4 +12,4 @@ When you start a new game, the game will take you through a tutorial that explai
 
 ![Name Screen](https://vignette1.wikia.nocookie.net/i-chu/images/1/15/Name_input.png/revision/latest?cb=20160111220604)
 ![Name Screen 2](https://vignette1.wikia.nocookie.net/i-chu/images/8/86/Birthday_input.png/revision/latest?cb=20160111220648)
-![Name Screen](https://vignette1.wikia.nocookie.net/i-chu/images/7/7c/Birthday_confirmation.png/revision/latest?cb=20160111220750)
+![Name Screen 3](https://vignette1.wikia.nocookie.net/i-chu/images/7/7c/Birthday_confirmation.png/revision/latest?cb=20160111220750)
