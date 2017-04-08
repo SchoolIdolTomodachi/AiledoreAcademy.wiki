@@ -1,6 +1,6 @@
 ![Start Screen](https://vignette3.wikia.nocookie.net/i-chu/images/2/26/Start_screen.png/revision/latest/scale-to-width-down/300?cb=20160304183927)
 
-Here is the start screen when the game starts up. The red button at the top is to clear the cache, and the blue is to restore story data you have unlocked.
+Here is the start screen when the game starts up. The red button at the top is to clear the cache, and the blue button is to restore story data you have unlocked.
 
 If you are starting for the first time, then this screen will pop up.
 
