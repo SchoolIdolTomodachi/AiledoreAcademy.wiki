@@ -2,8 +2,9 @@ Depending on your device, there are different ways to download I-Chu.
 
 # Android
 
-1. Download [QooApp](https://apps.qoo-app.com/en/app/880). 
-2. After you have the app installed, search I-Chu. Tap it and install it. If you already have QooApp you can just skip straight to searching I-Chu.
+1. Go to Device settings> General> Security. Make sure that you check off "Allow installation of apps from sources other from the Play store"
+2. Download [QooApp](https://apps.qoo-app.com/en/app/880). 
+3. After you have the app installed, search I-Chu. Tap it and install it. If you already have QooApp you can just skip straight to searching I-Chu.
 
 # iOS
 
