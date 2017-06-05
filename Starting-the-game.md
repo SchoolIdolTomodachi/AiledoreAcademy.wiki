@@ -4,7 +4,7 @@ Here is the start screen when the game starts up. The red button at the top is t
 
 If you are starting for the first time, then this screen will pop up.
 
-![Download Screen](https://vignette4.wikia.nocookie.net/i-chu/images/b/b8/Start.png/revision/latest?cb=20160111215135)
+![Download Screen](https://i.imgur.com/Rq7O2qk.png)
 
 Click **New Play** if you starting for the first time, or **Data Transfer** if you are transferring your game.
 
